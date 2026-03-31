@@ -1,0 +1,27 @@
+<svg viewBox="0 0 400 300" xmlns="http://www.w3.org/2000/svg">
+  <!-- GBs Logo -->
+  <defs>
+    <style>
+      .gbs-text {
+        font-size: 120px;
+        font-weight: bold;
+        font-family: 'Arial Black', sans-serif;
+        letter-spacing: -5px;
+      }
+      .star {
+        fill: currentColor;
+      }
+    </style>
+  </defs>
+  
+  <!-- Main text -->
+  <text x="50" y="180" class="gbs-text" fill="currentColor">GBs</text>
+  
+  <!-- Star -->
+  <g class="star" transform="translate(280, 80)">
+    <polygon points="0,-20 5,-5 20,-5 10,5 15,20 0,10 -15,20 -10,5 -20,-5 -5,-5"/>
+  </g>
+  
+  <!-- Decorative line -->
+  <line x1="50" y1="210" x2="300" y2="210" stroke="currentColor" stroke-width="3" stroke-linecap="round"/>
+</svg>
